@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Main login box */
+.login-box {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+}
+
+.logo {
+  font-family: cursive;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #dbdbdb;
+  background-color: #fafafa;
+  border-radius: 3px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 8px;
+  background-color: #4cb5f9;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* OR Divider */
+.or-divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.or-divider span {
+  margin: 0 10px;
+  color: gray;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+/* Facebook login */
+.facebook-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #385185;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.facebook-login img {
+  width: 18px;
+  margin-right: 8px;
+}
+
+/* Forgot password */
+.forgot-password {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #00376b;
+  cursor: pointer;
+}
+
+/* Signup box */
+.signup-box {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 20px;
+  width: 350px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.signup-box span {
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* App download */
+.app-download {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.store-logos img {
+  width: 140px;
+  margin: 10px 5px;
+}
